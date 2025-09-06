@@ -1,0 +1,35 @@
+{
+  "name": "terminal-ai-assistant",
+  "version": "1.0.0",
+  "description": "A lightweight terminal-based AI assistant powered by Google Gemini",
+  "main": "src/index.js",
+  "type": "module",
+  "bin": {
+    "ai-ask": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node src/index.js",
+    "install-global": "npm install -g .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "assistant",
+    "terminal",
+    "cli",
+    "gemini",
+    "chatbot",
+    "conversational-ai"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/google": "^2.0.5",
+    "@ai-sdk/openai": "^2.0.11",
+    "ai": "^5.0.11",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
+  }
+}
